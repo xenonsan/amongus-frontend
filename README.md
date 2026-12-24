@@ -43,7 +43,7 @@ Node.js 18 以上が必要です。
 
 ## Renderにデプロイ
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/xenonsan/amongus-frontend)
 
 リポジトリをフォークして上のボタンからデプロイするか、
 Renderのダッシュボードで New → Web Service → このリポジトリを選択してください。
@@ -53,6 +53,8 @@ Renderのダッシュボードで New → Web Service → このリポジトリ�
 無料プランは15分アクセスがないとスリープし、次回アクセス時に起動待ちが発生します。
 
 ## Vercelにデプロイ
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/xenonsan/amongus-frontend)
 
 リポジトリをインポートするだけでOKです（Framework Preset: Other）。
 `public/` が静的配信され、`vercel.json` の rewrites で
