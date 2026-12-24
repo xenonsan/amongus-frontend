@@ -1,0 +1,12 @@
+{
+  "name": "amongus-frontend",
+  "version": "1.0.0",
+  "description": "Among Us WebGL frontend replica: serves the prebuilt client and reverse-proxies game traffic to the origin server. Zero dependencies.",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}

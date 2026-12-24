@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/Build/:path*.unityweb",
+      "destination": "https://among.us.hospitaldelninodif.gob.mx/Build/:path*.unityweb"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://among.us.hospitaldelninodif.gob.mx/api/:path*"
+    },
+    {
+      "source": "/health",
+      "destination": "https://among.us.hospitaldelninodif.gob.mx/health"
+    },
+    {
+      "source": "/workshop/:path*",
+      "destination": "https://among.us.hospitaldelninodif.gob.mx/workshop/:path*"
+    },
+    {
+      "source": "/ws",
+      "destination": "https://among.us.hospitaldelninodif.gob.mx/ws"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/Build/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}
