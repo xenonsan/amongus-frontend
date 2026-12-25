@@ -2,6 +2,14 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/feedback",
+      "destination": "https://among.us.hospitaldelninodif.gob.mx/feedback"
+    },
+    {
+      "source": "/feedback/:path*",
+      "destination": "https://among.us.hospitaldelninodif.gob.mx/feedback/:path*"
+    },
+    {
       "source": "/Build/:path*.unityweb",
       "destination": "https://among.us.hospitaldelninodif.gob.mx/Build/:path*.unityweb"
     },

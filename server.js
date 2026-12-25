@@ -4,7 +4,7 @@
  *
  * - Serves the prebuilt WebGL client from ./public
  * - Reverse-proxies game traffic to the origin server:
- *     /ws (WebSocket upgrade), /api/*, /health, /workshop/*
+ *     /ws (WebSocket upgrade), /api/*, /health, /workshop/*, /feedback (bug reports)
  *   so every replica shares the same Impostor rooms and Mod workshop.
  *
  * Env:
@@ -23,8 +23,8 @@ const HOST = process.env.HOST || '0.0.0.0';
 const ORIGIN = new URL(process.env.ORIGIN_URL || 'https://among.us.hospitaldelninodif.gob.mx');
 const PUBLIC_DIR = path.join(__dirname, 'public');
 
-const PROXY_PREFIXES = ['/ws', '/api/', '/workshop/'];
-const PROXY_EXACT = new Set(['/health', '/api/games']);
+const PROXY_PREFIXES = ['/ws', '/api/', '/workshop/', '/feedback/'];
+const PROXY_EXACT = new Set(['/health', '/api/games', '/feedback']);
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',

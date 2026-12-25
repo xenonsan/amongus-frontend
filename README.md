@@ -15,7 +15,7 @@ Among Us（WebGL版）の**フロントエンド複製パッケージ**です。
    ▼
 このサーバー (npm start / Node、依存パッケージなし)
    ├─ / , /Build/*, アイコン等  → public/ のビルド済みクライアントを配信
-   └─ /ws (WebSocket), /api/*, /health, /workshop/*
+   └─ /ws (WebSocket), /api/*, /health, /workshop/*, /feedback
                                 → 元サーバーへリバースプロキシ
                                      ├─ Impostor（ゲームサーバー）
                                      └─ Modワークショップ
@@ -58,7 +58,7 @@ Renderのダッシュボードで New → Web Service → このリポジトリ�
 
 リポジトリをインポートするだけでOKです（Framework Preset: Other）。
 `public/` が静的配信され、`vercel.json` の rewrites で
-`/api/*`・`/health`・`/workshop/*` が元サーバーへプロキシされます。
+`/api/*`・`/health`・`/workshop/*`・`/feedback`（バグ報告・要望ページ） が元サーバーへプロキシされます。画面右下の「バグ報告・要望」リンクから、どのインスタンスでも同じ窓口に投稿できます。
 
 注意（未検証）:
 
